@@ -1,3 +1,5 @@
+<img width="1434" height="731" alt="soccer-pitch" src="https://github.com/user-attachments/assets/d1d2c4dc-d002-47c6-82a6-77ec02a4aef3" />
+
 # Women's vs. Men's International Soccer Goals — Hypothesis Test
 
 A statistical analysis testing whether more goals are scored in women's international soccer matches than in men's.
